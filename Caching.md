@@ -24,7 +24,7 @@ CoreConcerns is designed to handle cross-cutting concerns for .NET applications 
 To install CoreConcerns, use the following NuGet command:
 
 ```shell
-dotnet add package CoreConcerns
+dotnet add package CoreConcerns.Caching
 ```
 
 Or, search for `CoreConcerns` in the NuGet Package Manager UI and install it from there.
