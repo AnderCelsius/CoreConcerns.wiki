@@ -11,6 +11,7 @@ dotnet add package CoreConcerns.Validation
 
 # For exception handling
 dotnet add package CoreConcerns.ExceptionHandling
+```
 
 
 ### 2. Update the Configuration in Startup
@@ -29,5 +30,5 @@ public void ConfigureServices(IServiceCollection services)
     // Setup for Exception Handling
     services.AddCoreConcernsExceptionHandling();
 }
-
+```
 
