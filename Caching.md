@@ -1,4 +1,4 @@
-# CoreConcerns Wiki
+# CoreConcerns Caching Wiki
 
 Welcome to the CoreConcerns Wiki! This page provides a comprehensive guide to using the CoreConcerns library with a focus on the InMemoryCache implementation.
 
